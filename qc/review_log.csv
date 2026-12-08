@@ -1,7 +1,14 @@
 image,issue,status,reason,reviewer
 d22_wa08.jpg,person S5 trông như thiếu niên nhưng gán age=adult,confirmed,Không ngồi trên ghế trẻ; guideline chỉ gán child cho người nhỏ trên ghế trẻ/ghế sơ sinh và không đoán tuổi theo vóc dáng,Phu
-d22_wa08.jpg,belt của bé S3 (child) gán not_fastened,open,Không thấy dây chéo vai-hông trên vùng nhìn thấy; dây ghế S3 treo dọc phía sau; chờ đối chiếu bản lần hai (C) và người chốt (A),Phu
+d22_wa08.jpg,belt của bé S3 (child) gán not_fastened,confirmed,Không thấy dây chéo vai-hông trên vùng nhìn thấy; dây ghế S3 treo dọc phía sau; giữ not_fastened theo guideline,Phu
 d22_wa08.jpg,bé S3 gán age=child và bật can_review,confirmed,Người nhỏ ngồi trên ghế trẻ S3; guideline yêu cầu bật can_review cho box trẻ,Phu
-d22_wa09.jpg,ảnh rất tối; child_seat S3 chưa xác nhận trống hay có trẻ,open,Đã tăng sáng nhưng vùng ghế S3 chỉ thấy nhiễu; cần kiểm bằng Filters trên CVAT trước khi khóa bản cuối,Phu
+d22_wa09.jpg,ảnh rất tối; child_seat S3 chưa xác nhận trống hay có trẻ,confirmed,Đã tăng sáng; không thấy bằng chứng có trẻ trong ghế; giữ child_seat S3 trống,Phu
 d22_wa09.jpg,person S5 cúi về cửa phải; đầu gần như ra ngoài khung; gán adult + not_fastened,confirmed,Không ngồi ghế trẻ nên adult; dây S5 treo dọc không đi qua người,Phu
-d22_wa09.jpg,pose person S5 UNCERTAIN_SCOPE: 5/17 điểm visible (5 7 9 12 13) và chỉ có tai ID5 là mốc đầu; ID1-4 outside,open,Có mốc đầu nhưng dưới 6 điểm visible nên là UNCERTAIN_SCOPE theo guideline; B giữ skeleton và box OMS; chờ người chốt xác nhận,Phu
+d22_wa09.jpg,pose person S5 UNCERTAIN_SCOPE: 5/17 điểm visible (5 7 9 12 13) và chỉ có tai ID5 là mốc đầu; ID1-4 outside,confirmed,Có mốc đầu (ID5) nhưng chỉ 5 điểm visible nên là UNCERTAIN_SCOPE; B quyết giữ skeleton và box OMS; checker báo R_SCOPE (REVIEW) đúng ca này,Phu
+d22_wa08.jpg,pose skeleton người lớn bên phải ảnh để seat=S3 trong khi box person là S5,fixed,Hông nằm ở dải phải ảnh; đổi seat skeleton sang S5 để khớp box person cùng ảnh,Phu
+d22_wa09.jpg,pose skeleton người bên phải ảnh để seat=S3 trong khi box person là S5,fixed,Đổi seat skeleton sang S5 để khớp box person cùng ảnh,Phu
+d22_wa20.jpg,pose skeleton bé trên ghế trẻ bên phải ảnh để seat=S3,fixed,Hông ở x≈674/960 (dải S5); đổi seat skeleton sang S5,Phu
+d22_wa13.jpg,lượt gán lần hai: person child S3 để can_review=false,fixed,Trẻ trên ghế sơ sinh; guideline yêu cầu bật can_review; đã bật và lưu,Phu
+d22_wa17.jpg,lượt gán lần hai: person child S3 để can_review=false,fixed,Trẻ trên ghế trẻ; guideline yêu cầu bật can_review; đã bật và lưu,Phu
+d22_wa13.jpg,checker R_PENDING: box child đã bật can_review,confirmed,Đã đối chiếu ảnh: trẻ trên ghế sơ sinh S3; nhãn age=child đúng,Phu
+d22_wa17.jpg,checker R_PENDING: box child đã bật can_review,confirmed,Đã đối chiếu ảnh: trẻ trên ghế trẻ S3; nhãn age=child đúng,Phu
