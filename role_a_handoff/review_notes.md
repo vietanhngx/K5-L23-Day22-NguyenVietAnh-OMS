@@ -36,3 +36,9 @@ Sau khi khóa hai bản độc lập, kiểm tra main OMS job 38 và 39 đang tr
 ## Trạng thái review còn mở
 
 wa04/wa05 child review flags vẫn cần người phụ trách xác nhận. Belt/harness wa04 và geometry/age wa05 chưa chốt. So sánh reviewer OMS wa08/wa13/wa17 và Pose wa08/wa13 đang `BLOCKED_WAITING_TEAM_ARTIFACTS`: chưa có đủ cặp export độc lập của B/C; không mở hay dựng thay annotation của họ. Workspace CVAT đang là localhost; chưa được xác nhận là workspace chính thức Coach.
+
+## Đồng bộ handoff mới — 2026-12-08
+
+Fetch xác nhận PR #2 (`origin/vanh-handoff`, commit `f7501bc`) có `role_c_handoff/oms_independent.xml` (wa08) và `role_c_handoff/pose_independent.xml` (wa08, wa13). PR ghi đây là export CVAT for images 1.1, nhưng không kèm lock manifest. PR #1 (`origin/phu`) vẫn mở; body của PR liệt kê `B_oms_job43.xml`, `B_pose_job47.xml` và `B_lan2_oms.xml` là tệp không có trong PR. Tìm toàn bộ `D:\lab22` cũng không thấy các tệp đó. Job 37 và 41 trên CVAT localhost hiện không có shape; không thể dùng chúng thay export đã khóa của B.
+
+Do đó chưa xác nhận được điều kiện khóa/export cho các cặp cần review. Chưa mở nội dung XML C, chưa tính IoU/class/attribute/keypoint distance và chưa tạo overlay. Cần B cung cấp các export đã khóa cùng bằng chứng lock; cần C cung cấp export lượt đầu OMS wa13/wa17. Không dùng IoU liên annotator như độ chính xác gold. Sau khi có đủ cặp và bằng chứng khóa, A mới đối chiếu ảnh gốc, đề xuất phương án và chuyển ca chuyên môn cho người phụ trách.

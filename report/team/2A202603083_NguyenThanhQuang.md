@@ -18,7 +18,7 @@
 ## Export, kiểm tra và giới hạn
 
 - Before và reviewed-after XML của Role A: `role_a_handoff/oms_role_a_before.xml`, `role_a_handoff/oms_role_a_reviewed_after.xml`, `role_a_handoff/pose_role_a_before.xml`, `role_a_handoff/pose_role_a_reviewed_after.xml`.
-- CVAT API readback xác nhận job36 có 8 shape; job40 có 4 skeleton đủ 17 node. Job38/39 đã nạp prelabel đúng ảnh; job37/41 không bị Role A sửa.
+- CVAT API readback xác nhận job36 có 8 shape; job40 có 3 skeleton đủ 17 node ở reviewed-after (candidate ban đầu có 4 skeleton/68 keypoint). Job38/39 đã nạp prelabel đúng ảnh; job37/41 không bị Role A sửa.
 - Checker subset: OMS 0 ERROR / 2 REVIEW (child review flags); Pose 0 ERROR / 0 REVIEW. Checker không phát hiện đối tượng bị bỏ sót. Các box/keypoint là candidate; chưa đối chiếu gold và chưa được người review xác nhận.
 - Base commit trước phần hoàn tất: `08415a03239a84aae2eac9141e5aba7b704baf63` trên branch `ThanhQuang`. Commit chứa bàn giao sẽ được xác định bằng Git sau khi tạo; không gắn SHA base thành SHA sản phẩm.
 - CVAT ở localhost; chưa xác nhận đây là workspace chính thức của Coach. Lệnh `verify-submission` toàn nhóm chưa chạy trên gói Role A riêng.
