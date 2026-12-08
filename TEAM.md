@@ -4,7 +4,7 @@
 
 - Tên nhóm · NguyenVietAnh
 - Level và ca · LV2 - Ca sáng
-- Mã gói đề · `class-a-student` (ca sáng)
+- Mã gói đề · `class-a-student`
 - URL fork · https://github.com/vietanhngx/K5-L23-Day22-NguyenVietAnh-OMS
 
 ## Thành viên

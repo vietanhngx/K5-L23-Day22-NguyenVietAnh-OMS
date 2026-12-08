@@ -1,24 +1,30 @@
-image,issue,status,reason,reviewer
-d22_wa08.jpg,person S5 trông như thiếu niên nhưng gán age=adult,confirmed,Không ngồi trên ghế trẻ; guideline chỉ gán child cho người nhỏ trên ghế trẻ/ghế sơ sinh và không đoán tuổi theo vóc dáng,Phu
-d22_wa08.jpg,belt của bé S3 (child) gán not_fastened,confirmed,Không thấy dây chéo vai-hông trên vùng nhìn thấy; dây ghế S3 treo dọc phía sau; giữ not_fastened theo guideline,Phu
-d22_wa08.jpg,bé S3 gán age=child và bật can_review,confirmed,Người nhỏ ngồi trên ghế trẻ S3; guideline yêu cầu bật can_review cho box trẻ,Phu
-d22_wa09.jpg,ảnh rất tối; child_seat S3 chưa xác nhận trống hay có trẻ,confirmed,Đã tăng sáng; không thấy bằng chứng có trẻ trong ghế; giữ child_seat S3 trống,Phu
-d22_wa09.jpg,person S5 cúi về cửa phải; đầu gần như ra ngoài khung; gán adult + not_fastened,confirmed,Không ngồi ghế trẻ nên adult; dây S5 treo dọc không đi qua người,Phu
-d22_wa09.jpg,pose person S5 UNCERTAIN_SCOPE: 5/17 điểm visible (5 7 9 12 13) và chỉ có tai ID5 là mốc đầu; ID1-4 outside,confirmed,Có mốc đầu (ID5) nhưng chỉ 5 điểm visible nên là UNCERTAIN_SCOPE; B quyết giữ skeleton và box OMS; checker báo R_SCOPE (REVIEW) đúng ca này,Phu
-d22_wa08.jpg,pose skeleton người lớn bên phải ảnh để seat=S3 trong khi box person là S5,fixed,Hông nằm ở dải phải ảnh; đổi seat skeleton sang S5 để khớp box person cùng ảnh,Phu
-d22_wa09.jpg,pose skeleton người bên phải ảnh để seat=S3 trong khi box person là S5,fixed,Đổi seat skeleton sang S5 để khớp box person cùng ảnh,Phu
-d22_wa20.jpg,pose skeleton bé trên ghế trẻ bên phải ảnh để seat=S3,fixed,Hông ở x≈674/960 (dải S5); đổi seat skeleton sang S5,Phu
-d22_wa13.jpg,lượt gán lần hai: person child S3 để can_review=false,fixed,Trẻ trên ghế sơ sinh; guideline yêu cầu bật can_review; đã bật và lưu,Phu
-d22_wa17.jpg,lượt gán lần hai: person child S3 để can_review=false,fixed,Trẻ trên ghế trẻ; guideline yêu cầu bật can_review; đã bật và lưu,Phu
-d22_wa13.jpg,checker R_PENDING: box child đã bật can_review,confirmed,Đã đối chiếu ảnh: trẻ trên ghế sơ sinh S3; nhãn age=child đúng,Phu
-d22_wa17.jpg,checker R_PENDING: box child đã bật can_review,confirmed,Đã đối chiếu ảnh: trẻ trên ghế trẻ S3; nhãn age=child đúng,Phu
-d22_wa04.jpg,R_PENDING: can_review=true child candidate; CVAT annotation 4681,open,Checker emits REVIEW because the child box requires reviewer confirmation; candidate age=child and can_review=true. Confirm on source image.,pending human review
-d22_wa05.jpg,R_PENDING: can_review=true child candidate; CVAT annotation 4683,open,Checker emits REVIEW because the child box requires reviewer confirmation; candidate age=child and can_review=true. Confirm on source image.,pending human review
-d22_wa02.jpg,Age classification / belt evidence,open,Candidate adult and not_fastened; appearance is ambiguous under the no-size-only rule. Confirm age and visible torso evidence.,pending human review
-d22_wa03.jpg,Seat assignment for two person boxes,open,Candidate seats S3 and S5 from hip position; reviewer should confirm against seat bases. Two distinct people; no duplicate seat candidate.,pending human review
-d22_wa04.jpg,Child-seat harness vs vehicle belt,open,Candidate belt=unknown because seat harness is not evidence of vehicle shoulder-hip belt. Confirm from original high-resolution image.,pending human review
-d22_wa05.jpg,UNCERTAIN_SCOPE: Pose 17 omitted,open,Infant is partly hidden in a very dark image; fewer than 6 keypoints could be confidently marked visible. No skeleton was saved. Reviewer decides scope; OMS person box remains.,pending human review
-d22_wa05.jpg,Candidate bbox geometry and occlusion,fixed,Rechecked gamma-lifted full-resolution observation; corrected person/child_seat boxes to the visible infant/car-seat extent. Human confirmation still required for final QC.,AI-assisted validation
-d22_wa03.jpg,Pose task-local frame mapping,fixed,"Corrected mapping to Pose task frames: frame 1=wa03, frame 2=wa04; removed candidate from frame 4 (wa08, outside Role A). Final job 40 has only wa01/wa03/wa04 skeletons.",AI-assisted validation
+﻿"image","issue","status","reason","reviewer"
+"d22_wa08.jpg","person S5 trông như thiếu niên nhưng gán age=adult","confirmed","Không ngồi trên ghế trẻ; guideline chỉ gán child cho người nhỏ trên ghế trẻ/ghế sơ sinh và không đoán tuổi theo vóc dáng","Phu"
+"d22_wa08.jpg","belt của bé S3 (child) gán not_fastened","confirmed","Không thấy dây chéo vai-hông trên vùng nhìn thấy; dây ghế S3 treo dọc phía sau; giữ not_fastened theo guideline","Phu"
+"d22_wa08.jpg","bé S3 gán age=child và bật can_review","confirmed","Người nhỏ ngồi trên ghế trẻ S3; guideline yêu cầu bật can_review cho box trẻ","Phu"
+"d22_wa09.jpg","ảnh rất tối; child_seat S3 chưa xác nhận trống hay có trẻ","confirmed","Đã tăng sáng; không thấy bằng chứng có trẻ trong ghế; giữ child_seat S3 trống","Phu"
+"d22_wa09.jpg","person S5 cúi về cửa phải; đầu gần như ra ngoài khung; gán adult + not_fastened","confirmed","Không ngồi ghế trẻ nên adult; dây S5 treo dọc không đi qua người","Phu"
+"d22_wa09.jpg","pose person S5 UNCERTAIN_SCOPE: 5/17 điểm visible (5 7 9 12 13) và chỉ có tai ID5 là mốc đầu; ID1-4 outside","confirmed","Có mốc đầu (ID5) nhưng chỉ 5 điểm visible nên là UNCERTAIN_SCOPE; B quyết giữ skeleton và box OMS; checker báo R_SCOPE (REVIEW) đúng ca này","Phu"
+"d22_wa08.jpg","pose skeleton người lớn bên phải ảnh để seat=S3 trong khi box person là S5","fixed","Hông nằm ở dải phải ảnh; đổi seat skeleton sang S5 để khớp box person cùng ảnh","Phu"
+"d22_wa09.jpg","pose skeleton người bên phải ảnh để seat=S3 trong khi box person là S5","fixed","Đổi seat skeleton sang S5 để khớp box person cùng ảnh","Phu"
+"d22_wa20.jpg","pose skeleton bé trên ghế trẻ bên phải ảnh để seat=S3","fixed","Hông ở x≈674/960 (dải S5); đổi seat skeleton sang S5","Phu"
+"d22_wa13.jpg","lượt gán lần hai: person child S3 để can_review=false","fixed","Trẻ trên ghế sơ sinh; guideline yêu cầu bật can_review; đã bật và lưu","Phu"
+"d22_wa17.jpg","lượt gán lần hai: person child S3 để can_review=false","fixed","Trẻ trên ghế trẻ; guideline yêu cầu bật can_review; đã bật và lưu","Phu"
+"d22_wa13.jpg","checker R_PENDING: box child đã bật can_review","confirmed","Đã đối chiếu ảnh: trẻ trên ghế sơ sinh S3; nhãn age=child đúng","Phu"
+"d22_wa17.jpg","checker R_PENDING: box child đã bật can_review","confirmed","Đã đối chiếu ảnh: trẻ trên ghế trẻ S3; nhãn age=child đúng","Phu"
+"d22_wa04.jpg","R_PENDING: can_review=true child candidate; CVAT annotation 4681","confirmed","Trẻ ngồi trên ghế trẻ S3. Giữ child và can_review.","Codex (đối chiếu ảnh và XML)"
+"d22_wa05.jpg","R_PENDING: can_review=true child candidate; CVAT annotation 4683","open","Giữ box trẻ S3 và can_review. Ảnh tối, còn chờ xác nhận tuổi và biên box.","Codex (đối chiếu ảnh và XML)"
+"d22_wa02.jpg","Age classification / belt evidence","confirmed","Giữ adult S5 theo audit của A. Hai quai xanh là quai yếm; không thấy dây chéo vai–hông.","Codex (đối chiếu ảnh và XML)"
+"d22_wa03.jpg","Seat assignment for two person boxes","confirmed","Hai người ngồi hai phía của băng ghế sau. Giữ một box S3 và một box S5.","Codex (đối chiếu ảnh và XML)"
+"d22_wa04.jpg","Child-seat harness vs vehicle belt","confirmed","Thân trước của trẻ thấy đủ rõ và không có dây chéo vai–hông. Bản sau review dùng not_fastened.","Codex (đối chiếu ảnh và XML)"
+"d22_wa05.jpg","UNCERTAIN_SCOPE: Pose 17 omitted","confirmed","Ảnh tối, không xác định đủ 6 điểm nhìn thấy và mốc đầu. Sau review vẫn giữ ảnh, không có skeleton.","Nguyễn Việt Anh (review ảnh) và Codex (kiểm XML)"
+"d22_wa05.jpg","Candidate bbox geometry and occlusion","fixed","Rechecked gamma-lifted full-resolution observation; corrected person/child_seat boxes to the visible infant/car-seat extent. Human confirmation still required for final QC.","AI-assisted validation"
+"d22_wa03.jpg","Pose task-local frame mapping","fixed","Corrected mapping to Pose task frames: frame 1=wa03, frame 2=wa04; removed candidate from frame 4 (wa08, outside Role A). Final job 40 has only wa01/wa03/wa04 skeletons.","AI-assisted validation"
 "d22_wa20.jpg","Đối chiếu hai lượt Pose wa20","confirmed","A và B đều S5. Bản đối chiếu giữ occluded ID 4 và 12–17; dùng tọa độ B cho ID 1 và 8–11. XML lưu trong work/handoff/C/reviewed_wa20; chờ áp dụng vào task chính.","Codex (đối chiếu ảnh và hai XML)"
-"d22_wa08.jpg","Pose độc lập C: người bên phải để S3","open","Skeleton p2 của C nằm bên phải ảnh; box person và Pose lượt đầu B đều S5. Bản Pose ghép dùng skeleton S5 của B; chờ A chốt hai lượt.","Codex (đối chiếu hai XML)"
+"d22_wa08.jpg","Pose độc lập C: người bên phải để S3","open","Bản sau review dùng S5, khớp box OMS. Chờ A xác nhận kết quả đối chiếu hai lượt.","Codex (đối chiếu hai XML)"
+"d22_wa15.jpg","Đổi trẻ trên ghế S5 sang child","fixed","Ảnh gốc cho thấy trẻ ngồi trong ghế trẻ S5; đã đổi age và bật can_review trên CVAT.","Codex (đối chiếu ảnh và CVAT)"
+"d22_wa16.jpg","Item S3 trong vùng tối","open","Chưa phân biệt được vật rời với nội thất ở S3. Box vẫn có trong bản sau review.","Codex (đối chiếu ảnh và CVAT)"
+"d22_wa17.jpg","Điền belt và cờ review của trẻ S3","fixed","Vai và ngực quan sát rõ, không có dây chéo vai–hông; đã đặt not_fastened và bật can_review.","Codex (đối chiếu ảnh và CVAT)"
+"d22_wa18.jpg","Điền belt và cờ review của trẻ S3","fixed","Vùng dây quá tối; đã đặt unknown và bật can_review.","Codex (đối chiếu ảnh và CVAT)"
+"d22_wa20.jpg","Đổi trẻ trên ghế S5 sang child","fixed","Đã đổi age và bật can_review. Box S5 khớp Pose S5 đã đối chiếu.","Codex (đối chiếu ảnh và CVAT)"
+"d22_wa09.jpg","Chốt scope Pose wa09 sau review","fixed","Bản từng job có 5 điểm visible và một mốc đầu. Bản xuất sau review của C bỏ skeleton và giữ ảnh Pose cùng box người S5 trong OMS.","Nguyễn Việt Anh (CVAT review)"
