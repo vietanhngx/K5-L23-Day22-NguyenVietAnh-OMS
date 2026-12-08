@@ -1,0 +1,64 @@
+{
+  "cvat_version": "2.74.1",
+  "workspace": "local CVAT; official Coach workspace status not confirmed",
+  "oms": {
+    "task_id": 36,
+    "name": "class-a-day22-nguyenthanhquang-OMS",
+    "url": "http://localhost:8080/tasks/36",
+    "size": 20,
+    "segment_size": 5,
+    "overlap": 0,
+    "labels": {
+      "person": 274,
+      "child_seat": 275,
+      "item": 276
+    },
+    "role_a_job": {
+      "id": 36,
+      "url": "http://localhost:8080/jobs/36",
+      "start_frame": 0,
+      "stop_frame": 4,
+      "frames": [
+        "d22_wa01.jpg",
+        "d22_wa02.jpg",
+        "d22_wa03.jpg",
+        "d22_wa04.jpg",
+        "d22_wa05.jpg"
+      ]
+    }
+  },
+  "pose": {
+    "task_id": 37,
+    "name": "class-a-day22-nguyenthanhquang-Pose",
+    "url": "http://localhost:8080/tasks/37",
+    "size": 8,
+    "segment_size": 4,
+    "overlap": 0,
+    "label": {
+      "name": "person",
+      "id": 277,
+      "sublabel_count": 17
+    },
+    "role_a_job": {
+      "id": 40,
+      "url": "http://localhost:8080/jobs/40",
+      "start_frame": 0,
+      "stop_frame": 3,
+      "frames": [
+        "d22_wa01.jpg",
+        "d22_wa03.jpg",
+        "d22_wa04.jpg",
+        "d22_wa05.jpg"
+      ]
+    }
+  },
+  "task_owner": "ThanhQuang",
+  "organization_id": null,
+  "saved_and_read_back": true,
+  "exports": {
+    "oms": "oms_role_a_before.xml",
+    "pose": "pose_role_a_before.xml",
+    "format": "CVAT for images 1.1",
+    "save_images": false
+  }
+}

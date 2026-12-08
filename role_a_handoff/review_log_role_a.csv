@@ -1,0 +1,9 @@
+image,issue,status,reason,reviewer
+d22_wa04.jpg,R_PENDING: can_review=true child candidate; CVAT annotation 4681,open,Checker emits REVIEW because the child box requires reviewer confirmation; candidate age=child and can_review=true. Confirm on source image.,pending human review
+d22_wa05.jpg,R_PENDING: can_review=true child candidate; CVAT annotation 4683,open,Checker emits REVIEW because the child box requires reviewer confirmation; candidate age=child and can_review=true. Confirm on source image.,pending human review
+d22_wa02.jpg,Age classification / belt evidence,open,Candidate adult and not_fastened; appearance is ambiguous under the no-size-only rule. Confirm age and visible torso evidence.,pending human review
+d22_wa03.jpg,Seat assignment for two person boxes,open,Candidate seats S3 and S5 from hip position; reviewer should confirm against seat bases. Two distinct people; no duplicate seat candidate.,pending human review
+d22_wa04.jpg,Child-seat harness vs vehicle belt,open,Candidate belt=unknown because seat harness is not evidence of vehicle shoulder-hip belt. Confirm from original high-resolution image.,pending human review
+d22_wa05.jpg,UNCERTAIN_SCOPE: Pose 17 omitted,open,Infant is partly hidden in a very dark image; fewer than 6 keypoints could be confidently marked visible. No skeleton was saved. Reviewer decides scope; OMS person box remains.,pending human review
+d22_wa05.jpg,Candidate bbox geometry and occlusion,fixed,Rechecked gamma-lifted full-resolution observation; corrected person/child_seat boxes to the visible infant/car-seat extent. Human confirmation still required for final QC.,AI-assisted validation
+d22_wa03.jpg,Pose task-local frame mapping,fixed,"Corrected mapping to Pose task frames: frame 1=wa03, frame 2=wa04; removed candidate from frame 4 (wa08, outside Role A). Final job 40 has only wa01/wa03/wa04 skeletons.",AI-assisted validation

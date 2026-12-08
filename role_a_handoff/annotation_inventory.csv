@@ -1,0 +1,6 @@
+Image,Person,Adult,Child,Child seat,Item,Skeleton,QC status
+d22_wa01.jpg,1,1,0,0,0,1,Candidate saved; schema PASS; human review pending
+d22_wa02.jpg,1,1,0,0,0,N/A,Candidate saved; age needs human review; Pose N/A
+d22_wa03.jpg,2,2,0,0,0,2,Candidate saved; seat assignment needs human confirmation
+d22_wa04.jpg,1,0,1,1,0,1,Candidate saved; R_PENDING child review flag; belt review pending
+d22_wa05.jpg,1,0,1,1,0,0,Candidate saved; UNCERTAIN_SCOPE; dark geometry needs human review
