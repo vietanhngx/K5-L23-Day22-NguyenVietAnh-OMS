@@ -1,0 +1,7 @@
+image,issue,status,reason,reviewer
+d22_wa08.jpg,person S5 trông như thiếu niên nhưng gán age=adult,confirmed,Không ngồi trên ghế trẻ; guideline chỉ gán child cho người nhỏ trên ghế trẻ/ghế sơ sinh và không đoán tuổi theo vóc dáng,Phu
+d22_wa08.jpg,belt của bé S3 (child) gán not_fastened,open,Không thấy dây chéo vai-hông trên vùng nhìn thấy; dây ghế S3 treo dọc phía sau; chờ đối chiếu bản lần hai (C) và người chốt (A),Phu
+d22_wa08.jpg,bé S3 gán age=child và bật can_review,confirmed,Người nhỏ ngồi trên ghế trẻ S3; guideline yêu cầu bật can_review cho box trẻ,Phu
+d22_wa09.jpg,ảnh rất tối; child_seat S3 chưa xác nhận trống hay có trẻ,open,Đã tăng sáng nhưng vùng ghế S3 chỉ thấy nhiễu; cần kiểm bằng Filters trên CVAT trước khi khóa bản cuối,Phu
+d22_wa09.jpg,person S5 cúi về cửa phải; đầu gần như ra ngoài khung; gán adult + not_fastened,confirmed,Không ngồi ghế trẻ nên adult; dây S5 treo dọc không đi qua người,Phu
+d22_wa09.jpg,pose person S5 UNCERTAIN_SCOPE: 5/17 điểm visible (5 7 9 12 13) và chỉ có tai ID5 là mốc đầu; ID1-4 outside,open,Có mốc đầu nhưng dưới 6 điểm visible nên là UNCERTAIN_SCOPE theo guideline; B giữ skeleton và box OMS; chờ người chốt xác nhận,Phu
