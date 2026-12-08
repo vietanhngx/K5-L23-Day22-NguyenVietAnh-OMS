@@ -1,0 +1,288 @@
+{
+  "version": 0,
+  "tags": [],
+  "shapes": [
+    {
+      "id": 4924,
+      "label_id": 274,
+      "type": "rectangle",
+      "frame": 0,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        75.0,
+        96.0,
+        450.0,
+        640.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 189,
+          "value": "S3"
+        },
+        {
+          "spec_id": 190,
+          "value": "adult"
+        },
+        {
+          "spec_id": 191,
+          "value": "not_fastened"
+        },
+        {
+          "spec_id": 192,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4925,
+      "label_id": 274,
+      "type": "rectangle",
+      "frame": 1,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        505.0,
+        50.0,
+        936.0,
+        640.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 189,
+          "value": "S5"
+        },
+        {
+          "spec_id": 190,
+          "value": "adult"
+        },
+        {
+          "spec_id": 191,
+          "value": "not_fastened"
+        },
+        {
+          "spec_id": 192,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4926,
+      "label_id": 274,
+      "type": "rectangle",
+      "frame": 2,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        0.0,
+        220.0,
+        443.0,
+        640.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 189,
+          "value": "S3"
+        },
+        {
+          "spec_id": 190,
+          "value": "adult"
+        },
+        {
+          "spec_id": 191,
+          "value": "not_fastened"
+        },
+        {
+          "spec_id": 192,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4927,
+      "label_id": 274,
+      "type": "rectangle",
+      "frame": 2,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        513.0,
+        104.0,
+        819.0,
+        574.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 189,
+          "value": "S5"
+        },
+        {
+          "spec_id": 190,
+          "value": "adult"
+        },
+        {
+          "spec_id": 191,
+          "value": "not_fastened"
+        },
+        {
+          "spec_id": 192,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4928,
+      "label_id": 274,
+      "type": "rectangle",
+      "frame": 3,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": true,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        0.0,
+        267.0,
+        353.0,
+        640.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 189,
+          "value": "S3"
+        },
+        {
+          "spec_id": 190,
+          "value": "child"
+        },
+        {
+          "spec_id": 191,
+          "value": "unknown"
+        },
+        {
+          "spec_id": 192,
+          "value": "true"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4929,
+      "label_id": 275,
+      "type": "rectangle",
+      "frame": 3,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": true,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        43.0,
+        164.0,
+        434.0,
+        640.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 193,
+          "value": "S3"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4930,
+      "label_id": 274,
+      "type": "rectangle",
+      "frame": 4,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": true,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        198.0,
+        425.0,
+        358.0,
+        570.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 189,
+          "value": "S3"
+        },
+        {
+          "spec_id": 190,
+          "value": "child"
+        },
+        {
+          "spec_id": 191,
+          "value": "unknown"
+        },
+        {
+          "spec_id": 192,
+          "value": "true"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 4931,
+      "label_id": 275,
+      "type": "rectangle",
+      "frame": 4,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": true,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        0.0,
+        369.0,
+        426.0,
+        639.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 193,
+          "value": "S3"
+        }
+      ],
+      "elements": []
+    }
+  ],
+  "tracks": [],
+  "intervals": []
+}

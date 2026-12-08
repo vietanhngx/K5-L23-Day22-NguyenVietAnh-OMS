@@ -25,6 +25,58 @@
         "d22_wa04.jpg",
         "d22_wa05.jpg"
       ]
+    },
+    "jobs": {
+      "36": {
+        "scope": "Role A first pass",
+        "frames": [
+          "d22_wa01.jpg",
+          "d22_wa02.jpg",
+          "d22_wa03.jpg",
+          "d22_wa04.jpg",
+          "d22_wa05.jpg"
+        ],
+        "shapes_after_audit": 8
+      },
+      "37": {
+        "scope": "Role B; untouched by Role A",
+        "frames": [
+          "d22_wa06.jpg",
+          "d22_wa07.jpg",
+          "d22_wa08.jpg",
+          "d22_wa09.jpg",
+          "d22_wa10.jpg"
+        ],
+        "shapes_after_audit": 0
+      },
+      "38": {
+        "scope": "Role C prelabel segment",
+        "frames": [
+          "d22_wa11.jpg",
+          "d22_wa12.jpg",
+          "d22_wa13.jpg",
+          "d22_wa14.jpg",
+          "d22_wa15.jpg"
+        ],
+        "prelabel_imported": true,
+        "shape_count_after_import": 9,
+        "shape_count_immediately_after_import": 9,
+        "current_shape_count": 8,
+        "current_state": "in progress",
+        "readback_note": "wa14 has 1 shape in current readback vs 2 in work_noisy.xml and immediate post-import snapshot; no overwrite attempted because job is in progress"
+      },
+      "39": {
+        "scope": "Role C prelabel segment",
+        "frames": [
+          "d22_wa16.jpg",
+          "d22_wa17.jpg",
+          "d22_wa18.jpg",
+          "d22_wa19.jpg",
+          "d22_wa20.jpg"
+        ],
+        "prelabel_imported": true,
+        "shape_count_after_import": 10
+      }
     }
   },
   "pose": {
@@ -50,9 +102,37 @@
         "d22_wa04.jpg",
         "d22_wa05.jpg"
       ]
+    },
+    "jobs": {
+      "40": {
+        "scope": "Role A first pass",
+        "frames": [
+          "d22_wa01.jpg",
+          "d22_wa03.jpg",
+          "d22_wa04.jpg",
+          "d22_wa05.jpg"
+        ],
+        "skeletons_after_audit": 3,
+        "keypoints": 51,
+        "scope_notes": {
+          "wa03_S3": "skeleton omitted in reviewed-after: no reliable head marker and wrist uncertain",
+          "wa03_S5": "IDs 2/3 and 4/5 visually swapped and corrected",
+          "wa04_S3": "IDs 2/3 and 4/5 visually swapped; knee/ankle points corrected",
+          "wa05": "no skeleton; insufficient visible scope evidence"
+        }
+      },
+      "41": {
+        "scope": "Role B; untouched by Role A",
+        "frames": [
+          "d22_wa08.jpg",
+          "d22_wa09.jpg",
+          "d22_wa13.jpg",
+          "d22_wa20.jpg"
+        ],
+        "skeletons_after_audit": 0
+      }
     }
   },
-  "task_owner": "ThanhQuang",
   "organization_id": null,
   "saved_and_read_back": true,
   "exports": {
@@ -60,5 +140,47 @@
     "pose": "pose_role_a_before.xml",
     "format": "CVAT for images 1.1",
     "save_images": false
+  },
+  "official_workspace_confirmed": false,
+  "independent_annotations": {
+    "oms": {
+      "task_id": 38,
+      "name": "class-a-day22-nguyenthanhquang-OMS-independent-wa11-wa15",
+      "job_id": 42,
+      "frames": [
+        "d22_wa11.jpg",
+        "d22_wa15.jpg"
+      ],
+      "shapes": 5,
+      "locked_and_exported": true,
+      "artifact_directory": "outside repository: D:/lab22/private_day22_role_a/independent"
+    },
+    "pose": {
+      "task_id": 39,
+      "name": "class-a-day22-nguyenthanhquang-Pose-independent-wa20",
+      "job_id": 43,
+      "frames": [
+        "d22_wa20.jpg"
+      ],
+      "skeletons": 1,
+      "keypoints": 17,
+      "locked_and_exported": true,
+      "artifact_directory": "outside repository: D:/lab22/private_day22_role_a/independent"
+    }
+  },
+  "prelabel_import": {
+    "source": "data/prelabels/work_noisy.xml",
+    "target_task_id": 36,
+    "target_jobs": [
+      38,
+      39
+    ],
+    "job38_boxes": 9,
+    "job39_boxes": 10,
+    "job36_role_a_preserved": true,
+    "job37_role_b_preserved": true,
+    "immediate_job38_shape_count": 9,
+    "current_job38_shape_count": 8,
+    "wa14_mismatch": "source/import snapshot had 2 boxes; current CVAT readback has 1; preserve current state and ask C/Lead to reconcile"
   }
 }

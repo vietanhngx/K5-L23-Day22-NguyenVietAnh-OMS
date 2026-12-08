@@ -11,7 +11,7 @@
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | | | |
+| 1 | Nguyễn Thanh Quang | 2A202603083 | Role A — OMS/Pose gán lần đầu, OMS/Pose gán độc lập, audit keypoint trái/phải, QC và seat map/bộ dữ liệu |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |

@@ -1,9 +1,23 @@
 image,issue,status,reason,reviewer
-d22_wa04.jpg,R_PENDING: can_review=true child candidate; CVAT annotation 4681,open,Checker emits REVIEW because the child box requires reviewer confirmation; candidate age=child and can_review=true. Confirm on source image.,pending human review
-d22_wa05.jpg,R_PENDING: can_review=true child candidate; CVAT annotation 4683,open,Checker emits REVIEW because the child box requires reviewer confirmation; candidate age=child and can_review=true. Confirm on source image.,pending human review
-d22_wa02.jpg,Age classification / belt evidence,open,Candidate adult and not_fastened; appearance is ambiguous under the no-size-only rule. Confirm age and visible torso evidence.,pending human review
-d22_wa03.jpg,Seat assignment for two person boxes,open,Candidate seats S3 and S5 from hip position; reviewer should confirm against seat bases. Two distinct people; no duplicate seat candidate.,pending human review
-d22_wa04.jpg,Child-seat harness vs vehicle belt,open,Candidate belt=unknown because seat harness is not evidence of vehicle shoulder-hip belt. Confirm from original high-resolution image.,pending human review
-d22_wa05.jpg,UNCERTAIN_SCOPE: Pose 17 omitted,open,Infant is partly hidden in a very dark image; fewer than 6 keypoints could be confidently marked visible. No skeleton was saved. Reviewer decides scope; OMS person box remains.,pending human review
-d22_wa05.jpg,Candidate bbox geometry and occlusion,fixed,Rechecked gamma-lifted full-resolution observation; corrected person/child_seat boxes to the visible infant/car-seat extent. Human confirmation still required for final QC.,AI-assisted validation
-d22_wa03.jpg,Pose task-local frame mapping,fixed,"Corrected mapping to Pose task frames: frame 1=wa03, frame 2=wa04; removed candidate from frame 4 (wa08, outside Role A). Final job 40 has only wa01/wa03/wa04 skeletons.",AI-assisted validation
+d22_wa02.jpg,Age and belt audit,fixed,"Ảnh gốc cho thấy người lớn ngồi S5; không thấy dây chéo vai–hông nên giữ adult/not_fastened.","AI-assisted visual audit; no human sign-off"
+d22_wa03.jpg,OMS seat and box geometry,fixed,"Vị trí hông xác nhận hai người ở S3/S5. Mở rộng box S5 để gồm hai bàn tay đang thấy; CVAT job36 readback xác nhận.","AI-assisted visual audit; no human sign-off"
+d22_wa03.jpg,Pose left/right IDs 2/3 and 4/5,fixed,"Đối chiếu mắt/tai trên ảnh gốc thấy hai cặp của skeleton S5 ngược phía ảnh; đổi tọa độ/cờ.","AI-assisted visual audit; no human sign-off"
+d22_wa04.jpg,OMS box geometry and occlusion,fixed,"Mở rộng person box đến phần chân nhìn thấy, chỉnh child_seat box; giữ occluded=true.","AI-assisted visual audit; no human sign-off"
+d22_wa04.jpg,Pose left/right IDs 2/3 and 4/5,fixed,"Đối chiếu mắt/tai trên ảnh gốc thấy hai cặp của skeleton S3 ngược phía ảnh; đổi tọa độ/cờ.","AI-assisted visual audit; no human sign-off"
+d22_wa01.jpg,Pose knee IDs 14/15,fixed,"Overlay ảnh gốc cho thấy hai điểm nằm trên váy, không định vị được gối ±5/20 px; đổi thành outside thay vì giữ tọa độ giả.","AI-assisted visual audit; no human sign-off"
+d22_wa03.jpg,Pose scope S3,open,"Không giữ skeleton S3 trong reviewed-after: ID1 ban đầu trên đỉnh tóc, không có head landmark đáng tin cậy; cổ tay phải cũng mơ hồ. Chờ reviewer xác nhận không đủ scope.","human review pending"
+d22_wa04.jpg,Pose knee and ankle coordinates,fixed,"Overlay ảnh gốc cho thấy ID14–17 nằm lệch lên bolster; đặt lại gối/cổ chân theo chân đang thấy trong car seat, cổ chân occluded.","AI-assisted visual audit; no human sign-off"
+d22_wa04.jpg,R_PENDING can_review=true child,open,"Giữ age=child và can_review=true theo guideline; người phụ trách cần xác nhận candidate trước Release.","human review pending"
+d22_wa04.jpg,Belt versus child-seat harness,open,"Giữ belt=unknown vì harness/dây xe không đủ rõ để khẳng định fastened hoặc not_fastened.","human review pending"
+d22_wa05.jpg,R_PENDING can_review=true child,open,"Giữ age=child và can_review=true; ảnh quá tối để xác nhận age chắc chắn.","human review pending"
+d22_wa05.jpg,Person and child_seat geometry/occlusion,open,"Candidate person/child_seat S3 có trong CVAT, nhưng ranh giới không đủ chắc do ảnh thiếu sáng.","human review pending"
+d22_wa05.jpg,Pose scope,open,"Không tạo skeleton; ảnh gốc/crop không chứng minh được ≥6 keypoint visible cùng head landmark. UNCERTAIN_SCOPE chờ người phụ trách xác nhận.","human review pending"
+d22_wa11.jpg,HANDOFF_PENDING_PEER_LOCK: OMS independent annotation,open,"Task độc lập đã export/checksum trước khi mở prelabel; chưa chia cho B đến khi bản lần đầu của C khóa/export.","waiting for C artifact lock"
+d22_wa15.jpg,HANDOFF_PENDING_PEER_LOCK: OMS independent annotation,open,"Task độc lập đã export/checksum trước khi mở prelabel; chưa chia cho B đến khi bản lần đầu của C khóa/export.","waiting for C artifact lock"
+d22_wa20.jpg,HANDOFF_PENDING_PEER_LOCK: Pose independent annotation,open,"Task độc lập đã export/checksum trước khi mở prelabel; chưa chia cho C đến khi bản lần đầu của B khóa/export.","waiting for B artifact lock"
+d22_wa08.jpg,BLOCKED_WAITING_TEAM_ARTIFACTS: OMS reviewer comparison,open,"Chưa có cặp export độc lập B/C cho wa08; không mở hoặc dựng nhãn thay thành viên khác.","waiting for B/C artifacts"
+d22_wa13.jpg,BLOCKED_WAITING_TEAM_ARTIFACTS: OMS reviewer comparison,open,"Chưa có cặp export độc lập B/C cho wa13; không mở hoặc dựng nhãn thay thành viên khác.","waiting for B/C artifacts"
+d22_wa17.jpg,BLOCKED_WAITING_TEAM_ARTIFACTS: OMS reviewer comparison,open,"Chưa có cặp export độc lập B/C cho wa17; không mở hoặc dựng nhãn thay thành viên khác.","waiting for B/C artifacts"
+d22_wa08.jpg,BLOCKED_WAITING_TEAM_ARTIFACTS: Pose reviewer comparison,open,"Chưa có cặp export độc lập B/C cho wa08; không mở hoặc dựng nhãn thay thành viên khác.","waiting for B/C artifacts"
+d22_wa13.jpg,BLOCKED_WAITING_TEAM_ARTIFACTS: Pose reviewer comparison,open,"Chưa có cặp export độc lập B/C cho wa13; không mở hoặc dựng nhãn thay thành viên khác.","waiting for B/C artifacts"
+d22_wa14.jpg,PRELABEL_READBACK_MISMATCH OMS job 38,open,"Ngay sau import job38 có 9 shape; readback hiện tại có 8 và wa14 chỉ còn 1 thay vì 2 box của work_noisy.xml. Job đang in progress; giữ nguyên không ghi đè, nhờ C/Lead đối chiếu.","needs C/Lead reconciliation"

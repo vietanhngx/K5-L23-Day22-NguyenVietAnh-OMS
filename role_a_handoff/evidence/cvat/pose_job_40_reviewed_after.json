@@ -1,0 +1,992 @@
+{
+  "version": 0,
+  "tags": [],
+  "shapes": [
+    {
+      "id": 4951,
+      "label_id": 277,
+      "type": "skeleton",
+      "frame": 0,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [],
+      "attributes": [
+        {
+          "spec_id": 195,
+          "value": "S3"
+        }
+      ],
+      "elements": [
+        {
+          "id": 4969,
+          "label_id": 282,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            158.0,
+            194.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4970,
+          "label_id": 283,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            285.0,
+            285.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4954,
+          "label_id": 284,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            168.0,
+            284.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4955,
+          "label_id": 285,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            333.0,
+            402.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4956,
+          "label_id": 286,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            111.0,
+            450.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4957,
+          "label_id": 287,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            433.0,
+            548.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4958,
+          "label_id": 288,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            95.0,
+            548.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4959,
+          "label_id": 289,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            280.0,
+            442.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4960,
+          "label_id": 290,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            201.0,
+            441.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4961,
+          "label_id": 291,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4962,
+          "label_id": 292,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4963,
+          "label_id": 293,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4964,
+          "label_id": 294,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4965,
+          "label_id": 278,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            207.0,
+            204.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4966,
+          "label_id": 279,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            226.0,
+            178.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4967,
+          "label_id": 280,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            188.0,
+            178.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4968,
+          "label_id": 281,
+          "type": "points",
+          "frame": 0,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            252.0,
+            194.0
+          ],
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "id": 4952,
+      "label_id": 277,
+      "type": "skeleton",
+      "frame": 1,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [],
+      "attributes": [
+        {
+          "spec_id": 195,
+          "value": "S5"
+        }
+      ],
+      "elements": [
+        {
+          "id": 4984,
+          "label_id": 291,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4971,
+          "label_id": 278,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            709.0,
+            259.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4972,
+          "label_id": 279,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            719.0,
+            250.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4973,
+          "label_id": 280,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            700.0,
+            249.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4974,
+          "label_id": 281,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            748.0,
+            239.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4975,
+          "label_id": 282,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            675.0,
+            240.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4976,
+          "label_id": 283,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            760.0,
+            294.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4977,
+          "label_id": 284,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            605.0,
+            289.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4978,
+          "label_id": 285,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            809.0,
+            436.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4979,
+          "label_id": 286,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            580.0,
+            425.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4980,
+          "label_id": 287,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            774.0,
+            489.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4981,
+          "label_id": 288,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            521.0,
+            500.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4982,
+          "label_id": 289,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            728.0,
+            488.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4983,
+          "label_id": 290,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            650.0,
+            488.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4985,
+          "label_id": 292,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4986,
+          "label_id": 293,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4987,
+          "label_id": 294,
+          "type": "points",
+          "frame": 1,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            0.0
+          ],
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "id": 4953,
+      "label_id": 277,
+      "type": "skeleton",
+      "frame": 2,
+      "group": 0,
+      "source": "auto",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [],
+      "attributes": [
+        {
+          "spec_id": 195,
+          "value": "S3"
+        }
+      ],
+      "elements": [
+        {
+          "id": 5004,
+          "label_id": 289,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            292.0,
+            425.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4988,
+          "label_id": 290,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            234.0,
+            425.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4989,
+          "label_id": 291,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            278.0,
+            465.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4990,
+          "label_id": 292,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            115.0,
+            459.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4991,
+          "label_id": 293,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            285.0,
+            525.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4992,
+          "label_id": 294,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            40.0,
+            507.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4993,
+          "label_id": 278,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            268.0,
+            316.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4994,
+          "label_id": 279,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            278.0,
+            304.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4995,
+          "label_id": 280,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            257.0,
+            304.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4996,
+          "label_id": 281,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            302.0,
+            314.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4997,
+          "label_id": 282,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            226.0,
+            314.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4998,
+          "label_id": 283,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            295.0,
+            347.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 4999,
+          "label_id": 284,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            215.0,
+            347.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5000,
+          "label_id": 285,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            329.0,
+            387.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5001,
+          "label_id": 286,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            176.0,
+            388.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5002,
+          "label_id": 287,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            321.0,
+            420.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5003,
+          "label_id": 288,
+          "type": "points",
+          "frame": 2,
+          "group": 0,
+          "source": "auto",
+          "score": 1.0,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            191.0,
+            414.0
+          ],
+          "attributes": []
+        }
+      ]
+    }
+  ],
+  "tracks": [],
+  "intervals": []
+}

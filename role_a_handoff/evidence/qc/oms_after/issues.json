@@ -1,0 +1,24 @@
+[
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "7fceb871ac636a18",
+    "annotation_uids": [
+      "7fceb871ac636a18-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa04.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "ccd364e53932983f",
+    "annotation_uids": [
+      "ccd364e53932983f-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa05.jpg"
+  }
+]

@@ -1,6 +1,6 @@
 Image,Person,Adult,Child,Child seat,Item,Skeleton,QC status
-d22_wa01.jpg,1,1,0,0,0,1,Candidate saved; schema PASS; human review pending
-d22_wa02.jpg,1,1,0,0,0,N/A,Candidate saved; age needs human review; Pose N/A
-d22_wa03.jpg,2,2,0,0,0,2,Candidate saved; seat assignment needs human confirmation
-d22_wa04.jpg,1,0,1,1,0,1,Candidate saved; R_PENDING child review flag; belt review pending
-d22_wa05.jpg,1,0,1,1,0,0,Candidate saved; UNCERTAIN_SCOPE; dark geometry needs human review
+d22_wa01.jpg,1,1,0,0,0,1,"11 visible/2 occluded/4 outside; knees under skirt changed to outside; human review not signed"
+d22_wa02.jpg,1,1,0,0,0,N/A,"Adult/S5 and not_fastened visually audited; Pose N/A"
+d22_wa03.jpg,2,2,0,0,0,1,"S3/S5 verified from hips; S5 box extended to hands; S5 Pose side pairs corrected; S3 omitted for insufficient head marker, review open"
+d22_wa04.jpg,1,0,1,1,0,1,"OMS extent corrected; Pose left/right and leg landmarks audited; child and belt still need human confirmation"
+d22_wa05.jpg,1,0,1,1,0,0,"Dark image; OMS geometry/age review open; no Pose skeleton, UNCERTAIN_SCOPE awaits responsible confirmation"

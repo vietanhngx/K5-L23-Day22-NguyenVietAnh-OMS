@@ -1,14 +1,38 @@
-# Ghi ch? review Role A ? candidate
+# Ghi chú audit và review Role A — candidate labels
 
-C?c nh?n d??i ??y ?? ???c l?u trong CVAT local v? export, nh?ng l? AI-assisted candidate; reviewer c?n ??i chi?u ?nh g?c tr??c khi ch?t. ?nh g?c 960?640 kh?ng s?a. B?n quan s?t t?ng s?ng/crop v? overlay n?m ngo?i repo t?i `D:\lab22\class-a-student\role_a_observation\review`.
+## Phạm vi và nguồn
 
-- `d22_wa01.jpg`: m?t ng??i candidate adult/S3; kh?ng th?y d?y vai-h?ng b?ng qua th?n; Pose 17 c? 17 node.
-- `d22_wa02.jpg`: m?t ng??i candidate adult/S5, `belt=not_fastened`; tu?i l? ?i?m m? h?, c?n reviewer x?c nh?n. Kh?ng g?n Pose theo scope.
-- `d22_wa03.jpg`: hai ng??i ri?ng; candidate S3 v? S5 theo h?ng; c?n reviewer x?c nh?n seat. M?i ng??i c? skeleton 17 node, ?nh/task frame mapping ?? s?a.
-- `d22_wa04.jpg`: m?t child/S3 trong m?t child_seat/S3; `can_review=true`, belt `unknown`; skeleton 17 ?i?m. Hai warning R_PENDING li?n quan child review flags tr?n wa04/wa05 l? REVIEW c? ch? ??ch.
-- `d22_wa05.jpg`: child/child_seat candidate S3 trong v?ng r?t t?i; `can_review=true`, belt `unknown`, box `occluded=true`. Kh?ng c? skeleton v? ch?a ?? b?ng ch?ng cho 6 visible points; reviewer quy?t ??nh `UNCERTAIN_SCOPE`.
-- Ch?a ph?t hi?n item r?i trong 5 ?nh; item count 0.
+Rà lại ảnh gốc Class A wa01–wa05 và overlay API readback của CVAT OMS job 36, Pose job 40. Kích thước ảnh 960×640; không sửa ảnh nguồn. Các candidate có AI hỗ trợ theo sự cho phép đã được xác nhận, nhưng chưa có human sign-off và chưa phải bản Release.
 
-## Checker
+## OMS lần đầu
 
-OMS: 0 ERROR, 2 REVIEW (`R_PENDING`, child can_review). Pose: 0 ERROR, 0 REVIEW. B?o c?o g?c trong `evidence/qc/`.
+- **wa01:** một person adult/S3, belt `not_fastened`; box ôm phần nhìn thấy. Pose S3 đủ 17 node.
+- **wa02:** một person adult/S5. Trên ảnh không thấy dây chéo vai–hông; giữ `not_fastened`. Không thuộc Pose.
+- **wa03:** hai người lớn ở S3 và S5 theo vị trí hông, không trùng seat. Box S5 ban đầu bỏ hai bàn tay; đã sửa thành `[513,104,819,574]` và đọc lại từ CVAT.
+- **wa04:** một child/S3 và child_seat/S3. Giữ `can_review=true`; `belt=unknown` vì không phân biệt chắc harness và belt xe. Đã mở rộng person box tới phần chân đang thấy và chỉnh child_seat box; hai shape `occluded=true`.
+- **wa05:** candidate child và child_seat ở S3. Ảnh rất tối; gamma crop chỉ cho thấy một phần người trong ghế, không đủ chắc để chốt ranh giới và trạng thái occlusion. Giữ `can_review=true`, ghi review mở.
+- Không thấy item rời thuộc scope trên năm ảnh; không gán chi tiết cố định của xe thành item.
+
+## Pose 17 lần đầu
+
+Kiểm overlay độ phân giải gốc cho toàn bộ 68 node của lượt đầu trên 4 skeleton: wa01 S3, wa03 S3/S5, wa04 S3. wa02 không thuộc pose. Đối chiếu visible/occluded/outside, mốc đầu và seat với OMS. Rà ảnh gốc làm thay đổi scope và trạng thái của các điểm dưới đây; export reviewed-after hiện có 3 skeleton/51 node.
+
+- wa01 S3: 11 visible, 2 occluded, 4 outside. Hai điểm gối ID14/15 ban đầu đặt trên váy, không phải vị trí gối nhìn thấy; đổi thành outside vì không định vị được ±5/20 px. Cặp mắt/tai đúng phía ảnh.
+- wa03 S3: bỏ skeleton khỏi reviewed-after. Ảnh cho thấy tóc/đầu cúi nhưng không xác định được mắt, tai hoặc mũi; ID1 ban đầu nằm trên đỉnh đầu, không phải mốc mũi. Cổ tay phải cũng không định vị chắc. Vì không còn head marker đáng tin cậy, người này không đạt scope tối thiểu; ghi open để reviewer kiểm.
+- wa03 S5: 9 visible, 4 occluded, 4 outside. Audit phát hiện ID2/3 và ID4/5 ngược phía ảnh; đã đổi tọa độ/cờ theo vị trí mắt/tai trên ảnh.
+- wa04 S3: 11 visible, 6 occluded, 0 outside. Audit phát hiện ID2/3 và ID4/5 ngược phía ảnh; đã đổi tọa độ/cờ theo mắt/tai. Điều chỉnh thêm gối/cổ chân tới chân thật trong car seat, thay vì đặt lên bolster ghế.
+- wa05: không lưu skeleton. Ảnh gốc/crop sáng hơn không cho ít nhất 6 keypoint visible và một head landmark xác định được; `UNCERTAIN_SCOPE` đang chờ người phụ trách xác nhận.
+
+## Annotation độc lập
+
+Đã tạo task CVAT nhãn trống riêng, chỉ nạp ảnh gốc wa11, wa15 và wa20. Trước khi mở `work_noisy.xml` hoặc bất kỳ artifact lần đầu nào của B/C, đã gán, đọc lại API, chuyển job sang completed, export CVAT for images 1.1 và khóa SHA-256:
+
+- OMS độc lập: task 38/job 42, ảnh wa11/wa15; 5 shape (2 người ở wa11; người lớn, trẻ và child_seat ở wa15).
+- Pose độc lập: task 39/job 43, ảnh wa20; 1 skeleton S5 với 17 node (10 visible, 7 occluded, 0 outside).
+- XML/ZIP, ảnh nguồn và thời điểm khóa ghi trong `D:\lab22\private_day22_role_a\independent\independent_lock_manifest.json`. Các bản độc lập nằm ngoài repo, chưa chia cho B/C trước khi artifact lần đầu của họ được khóa/export.
+
+Sau khi khóa hai bản độc lập, kiểm tra main OMS job 38 và 39 đang trống trước khi nạp prelabel. Đã import `work_noisy.xml` theo từng job và API readback xác nhận 9 shape ở wa11–wa15, 10 shape ở wa16–wa20. Job 36 của A, job 37 của B và Pose job 40 của A không bị thay thế.
+
+## Trạng thái review còn mở
+
+wa04/wa05 child review flags vẫn cần người phụ trách xác nhận. Belt/harness wa04 và geometry/age wa05 chưa chốt. So sánh reviewer OMS wa08/wa13/wa17 và Pose wa08/wa13 đang `BLOCKED_WAITING_TEAM_ARTIFACTS`: chưa có đủ cặp export độc lập của B/C; không mở hay dựng thay annotation của họ. Workspace CVAT đang là localhost; chưa được xác nhận là workspace chính thức Coach.
