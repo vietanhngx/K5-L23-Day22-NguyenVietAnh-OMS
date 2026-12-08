@@ -2,18 +2,18 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm
-- Level và ca
-- Mã gói đề
-- URL fork
+- Tên nhóm · NguyenVietAnh
+- Level và ca · LV2 - Ca sáng
+- Mã gói đề · `class-a-student` (ca sáng)
+- URL fork · https://github.com/vietanhngx/K5-L23-Day22-NguyenVietAnh-OMS
 
 ## Thành viên
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | Nguyễn Thanh Quang | 2A202603083 | OMS wa01–wa05, Pose wa01/03/04/05, gán độc lập và đối chiếu theo kế hoạch nhóm |
+| 2 | Chu Thiên Phú | 2A202603114 | OMS wa06–wa10, Pose wa08/09/13/20, tổng hợp review log |
+| 3 | Nguyễn Việt Anh | 2A202603095 | OMS wa11–wa20, gán độc lập, chốt pose wa20, QC và kiểm bài nộp |
 | 4 | | | |
 | 5 | | | |
 

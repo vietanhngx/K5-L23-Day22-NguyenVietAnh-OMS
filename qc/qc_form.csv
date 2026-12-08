@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,no,Chưa đủ XML OMS bản cuối để đối chiếu toàn bộ 20 ảnh,Codex (rà hồ sơ)
+2,Mọi child_seat kể cả ghế trống đã có box?,no,Đã có ghi nhận wa09 trong review log; còn thiếu bản cuối toàn nhóm,Codex (rà hồ sơ)
+3,Seat đúng seat map và trùng ghế có lý do?,no,Pose wa20 đã đối chiếu và giữ S5; chờ đối chiếu box person và toàn bộ bản OMS cuối,Codex (rà hồ sơ)
+4,Age có căn cứ và ca nghi trẻ đã can_review?,no,wa02 wa04 wa05 còn mở; bản độc lập C wa08 có R_PENDING,Codex (rà hồ sơ)
+5,Belt khớp bằng chứng nhìn thấy?,no,wa02 và wa04 còn mở trong review log,Codex (rà hồ sơ)
+6,Item đủ cỡ và không phải bộ phận xe?,no,Chưa có bản OMS cuối để kiểm lớp và kích thước item toàn bộ,Codex (rà hồ sơ)
+7,Box ôm phần nhìn thấy và occluded đúng?,no,wa05 có bằng chứng hiệu chỉnh box ở bản A; chưa đủ bản cuối để kiểm toàn bộ,Codex (rà hồ sơ)
+8,Đã lưu và export XML đủ thuộc tính?,no,Mới xác nhận các bản từng phần; thiếu 4 XML trước và sau của toàn nhóm,Codex (rà hồ sơ)
